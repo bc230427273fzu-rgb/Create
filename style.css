@@ -1,0 +1,15 @@
+     .carousel-item img {
+            height: 90vh;
+            object-fit: cover;
+        }
+
+        .carousel-caption {
+            background: rgba(0,0,0,0.5);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .btn-custom:hover {
+            transform: scale(1.1);
+            transition: 0.3s;
+        }
